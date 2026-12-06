@@ -588,6 +588,11 @@ footer {
   display: inline;
 }
 
+/* Blocks hidden by default (.ja) need block display in Japanese. */
+[data-lang="ja"] li.ja {
+  display: block;
+}
+
 /* The language button shows the language you can switch to. */
 #lang-toggle .lang-zh {
   display: none;
